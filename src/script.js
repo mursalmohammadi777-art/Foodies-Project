@@ -608,7 +608,7 @@ orderButtons.forEach((button) => {
 });
 
 // Customer reviews - Favorite dish reveal
-document.querySelectorAll("#customerReviews .favorite-dish").forEach((button) => {
+document.querySelectorAll("#testimonials .favorite-dish").forEach((button) => {
     button.addEventListener("click", () => {
         const card = button.closest(".review-card") ||
             button.closest("article");
