@@ -1,0 +1,62 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-dancing: "Dancing Script", cursive;
+}
+
+
+
+/* Fixed website background */
+body {
+    background-image:
+        linear-gradient(
+            rgba(11, 31, 58, 0.80),
+            rgba(11, 31, 58, 0.80)
+        ),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1920&q=85");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.btn {
+    position: relative;
+    overflow: hidden;
+    padding: 16px 28px;
+    background-color: #0B1F3A;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+
+    transition: color 500ms ease;
+}
+
+.btn-bg {
+    position: absolute;
+    inset: 0;
+    background-color: #D8B15A;
+
+    transform: translateX(-100%);
+    transition: transform 500ms ease;
+}
+
+.btn-text {
+    position: relative;
+    z-index: 1;
+}
+
+.btn:hover {
+    color: #0B1F3A;
+}
+
+.btn:hover .btn-bg {
+    transform: translateX(0);
+}

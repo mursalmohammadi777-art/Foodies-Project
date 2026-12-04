@@ -1,0 +1,2487 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodies</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body class="bg-[#faf9f5]">
+    
+    <nav class="bg-[#faf9f5] shadow-md fixed top-0 left-0 w-full z-50"> 
+
+        <div class="max-w-7xl mx-auto px-6 max-[600px]:px-4">
+
+            <div class="flex justify-between items-center h-16">
+
+                <h1 class="text-2xl font-bold text-gray-900 shrink-0">
+                Foodies
+                </h1>
+
+
+                
+<ul class="hidden md:flex gap-8 font-medium">
+    <li><a href="#home" class="hover:text-[#D8B15A] transition">Home</a></li>
+    <li><a href="#category" class="hover:text-[#D8B15A] transition">Category</a></li>
+    <li><a href="#behind-the-food" class="hover:text-[#D8B15A] transition">Behind The Food</a></li>
+    <li><a href="#menu" class="hover:text-[#D8B15A] transition">Menu</a></li>
+    <li><a href="#testimonials" class="hover:text-[#D8B15A] transition">Testimonials</a></li>
+    <li><a href="#contact" class="hover:text-[#D8B15A] transition">Contact</a></li>
+</ul>
+
+
+                <button class="btn hidden md:inline-flex">
+                    <span class="btn-bg"></span>
+                    <span class="btn-text">Menu</span>
+                </button>
+                
+                <button id="menuBtn"
+                    class="text-3xl md:hidden text-[#0B1F3A]"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="mobileMenu"
+                    type="button">
+                    ☰
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden bg-[#faf9f5] shadow-md">
+
+            <ul class="flex flex-col text-center py-5 gap-5 font-medium">
+
+                <li><a href="#" id="#" class="hover:text-[#D8B15A]">Home</a></li>
+                <li><a href="#" id="#" class="hover:text-[#D8B15A]">Menu</a></li>
+                <li><a href="#" id="#" class="hover:text-[#D8B15A]">About</a></li>
+                <li><a href="#" id="#" class="hover:text-[#D8B15A]">Gallery</a></li>
+                <li><a href="#" id="#" class="hover:text-[#D8B15A]">Contact</a></li>
+                <li>
+                    <button class="btn">
+                        <span class="btn-bg"></span>
+                        <span class="btn-text">Menu</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header id="home" class="min-h-screen grid grid-cols-[45%_55%] items-center p-[50px] relative overflow-hidden max-[900px]:grid-cols-1 max-[900px]:text-center max-[900px]:p-[30px] max-[600px]:p-[20px]">
+        <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover -z-10">
+            <source src="vide.mp4" type="video/mp4">
+        </video>
+
+
+        <div class="text-side content text-white z-10 w-[90%] max-[900px]:w-full">
+
+            <h1 class="text-[55px] max-[900px]:text-[40px] max-[600px]:text-[32px]">
+                Delicious food, unforgettable taste
+            </h1>
+
+            <p class="text-[20px] my-5 max-[600px]:text-[16px]">
+                Fresh meals made with love and delivered fast.
+            </p>
+
+            <button class="btn" id="changeFood" type="button">
+                <span class="btn-bg"></span>
+                <span class="btn-text">New Dish</span>
+            </button>
+        </div>
+
+
+        <div class="food-side h-125 relative max-[900px]:h-87.5 max-[600px]:h-70">
+
+            <div class="food food-1 transition-all duration-700 ease-in-out absolute w-87.5 -right-12.5 -top-2.5 max-[900px]:w-62.5 max-[900px]:right-1/2 max-[900px]:translate-x-1/2 max-[600px]:w-45">
+            <!-- BURGER -->
+                <img src="images/half-burger.png"
+                    class="desktop-img block w-87.5 max-[900px]:hidden"
+                    alt="Burger">
+
+
+                <img src="images/burgers.png"
+                    class="responsive-img hidden w-87.5 max-[900px]:block max-[900px]:w-62.5 max-[600px]:w-45"
+                    alt="Burgers">
+
+            </div>
+
+
+         <!-- PIZZA -->
+           <div class="food food-2 hidden absolute w-87.5 -right-12.5-top-2.5 transition-all duration-700 ease-in-out max-[900px]:w-62.5 max-[900px]:right-1/2 max-[900px]:translate-x-1/2 max-[600px]:w-45">
+
+                <img src="images/half-pizza.png"
+                    class="desktop-img block w-92.5 max-[900px]:hidden relative bottom-30"
+                    alt="Pizza">
+
+                <img src="images/full pizza.png"
+                    class="responsive-img hidden w-87.5 max-[900px]:block max-[900px]:w-62.5 max-[600px]:w-45"
+                    alt="Full pizza">
+
+            </div>
+
+
+          <!-- BIRYANI -->
+            <div class="food food-3 hidden absolute w-87.5 -right-12.5 -top-2.5 transition duration-700 ease-in-out max-[900px]:w-62.5 max-[900px]:right-1/2 max-[900px]:translate-x-1/2 max-[600px]:w-45">
+ 
+                <img src="images/birani.png"
+                    class="desktop-img block relative bottom-20 w-87.5 max-[900px]:hidden"
+                    alt="Biryani">
+
+        
+                <img src="images/Biryani_s_House-removebg-preview.png"
+                    class="responsive-img hidden w-87.5 max-[900px]:block max-[900px]:w-62.5 max-[600px]:w-45"
+                    alt="Biryani">
+
+            </div>
+
+        </div>
+
+    </header>
+    <!-- OFFERS -->
+    <section class="flex justify-center items-center pt-12 pb-16 px-4 bg-[#faf9f5]">
+
+        <div class="w-full max-w-5xl flex flex-col md:flex-row gap-6 md:gap-8">
+
+        <!-- BURGER OFFER -->
+            <div
+                class="w-full md:w-1/2 min-h-[180px] p-5 sm:p-6
+                   bg-[#0B1F3A] rounded-2xl
+                   flex items-center justify-center
+                   gap-5 sm:gap-8">
+
+                <img
+                    src="images/free burger.jpg"
+                    class="w-24 h-24 sm:w-32 sm:h-32 object-cover
+                           border-2 border-amber-300 rounded-full shrink-0"
+                     alt="Burger offer">
+
+
+                <div class="text-amber-50 font-dancing text-xl sm:text-2xl text-center">
+
+                    <h3>Special For Friday's</h3>
+
+                    <h2 class="pb-4">20% Off</h2>
+
+                    <button class="btn py-2 px-4 text-sm  border-amber-100">
+                        <span class="btn-bg"></span>
+                        <span class="btn-text">Order</span>
+                    
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PIZZA OFFER -->
+             <div
+                class="w-full md:w-1/2 min-h-[180px] p-5 sm:p-6
+                       bg-[#0B1F3A] rounded-2xl
+                       flex items-center justify-center
+                       gap-5 sm:gap-8">
+
+                <img
+                    src="images/free-pizza.jfif"
+                    class="w-24 h-24 sm:w-32 sm:h-32 object-cover
+                     border-2 border-amber-300 rounded-full shrink-0"
+                     alt="Pizza offer"
+                >
+
+                <div class="text-amber-50 font-dancing text-xl sm:text-2xl text-center">
+
+                    <h3>Special For Family's</h3>
+
+                    <h2 class="pb-4">40% Off</h2>
+
+                    <button class="btn py-2 px-4 text-sm  border-amber-100">
+                        <span class="btn-bg"></span>
+                        <span class="btn-text">Order</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY -->
+
+<section id="category" class="w-full overflow-hidden bg-white">
+
+    <div
+        id="foodCategories"
+        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 w-full"
+    >
+
+        <!-- HOT DOG -->
+        <div
+            class="category-card group flex flex-col items-center justify-center
+                   min-h-[230px] sm:min-h-[260px] lg:h-[420px]
+                   border border-gray-200
+                   bg-[#faf9f5]
+                   cursor-pointer
+                   transition-all duration-700 ease-in-out"
+        >
+
+            <div
+                class="food-info
+                       max-h-0 opacity-0 overflow-hidden
+                       text-center text-white
+                       transition-all duration-700 ease-in-out"
+            >
+                <h3 class="font-dancing text-xl sm:text-2xl font-bold">
+                    Hot Dog
+                </h3>
+
+                <p class="text-xs sm:text-sm">
+                    The tasty place
+                </p>
+            </div>
+
+            <img
+                src="images/hotdog.png"
+                alt="Hot Dog"
+                class="food-image
+                    w-28 h-28
+                    sm:w-32 sm:h-32
+                    lg:w-40 lg:h-40
+                    object-contain
+                    transition-[width,height]
+                    duration-[1500ms]
+                    ease-in-out"
+                >
+
+            <h2
+                class="food-title
+                       mt-5
+                       text-xl sm:text-2xl lg:text-3xl
+                       font-bold text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                HOT DOG
+            </h2>
+
+            <p
+                class="food-description
+                       text-xs sm:text-sm
+                       text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                Fresh & Tasty
+            </p>
+
+        </div>
+
+
+        <!-- BURGER -->
+        <div
+            class="category-card group flex flex-col items-center justify-center
+                   min-h-[230px] sm:min-h-[260px] lg:h-[420px]
+                   border border-gray-200
+                   bg-[#faf9f5]
+                   cursor-pointer
+                   transition-all duration-700 ease-in-out"
+        >
+
+            <div
+                class="food-info
+                       max-h-0 opacity-0 overflow-hidden
+                       text-center text-white
+                       transition-all duration-700 ease-in-out"
+            >
+                <h3 class="font-dancing text-xl sm:text-2xl font-bold">
+                    Burger
+                </h3>
+
+                <p class="text-xs sm:text-sm">
+                    The tasty place
+                </p>
+            </div>
+
+            <img
+                src="images/burger.png"
+                alt="Burger"
+                class="food-image
+                    w-28 h-28
+                    sm:w-32 sm:h-32
+                    lg:w-40 lg:h-40
+                    object-contain
+                    transition-[width,height]
+                    duration-[1500ms]
+                    ease-in-out"
+                >
+
+            <h2
+                class="food-title
+                       mt-5
+                       text-xl sm:text-2xl lg:text-3xl
+                       font-bold text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                BURGERS
+            </h2>
+
+            <p
+                class="food-description
+                       text-xs sm:text-sm
+                       text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                Delicious
+            </p>
+
+        </div>
+        <!-- CRISPY CHICKEN -->
+        <div
+            class="category-card group flex flex-col items-center justify-center
+                   min-h-[230px] sm:min-h-[260px] lg:h-[420px]
+                   border border-gray-200
+                   bg-[#faf9f5]
+                   cursor-pointer
+                   transition-all duration-700 ease-in-out"
+        >
+
+            <div
+                class="food-info
+                       max-h-0 opacity-0 overflow-hidden
+                       text-center text-white
+                       transition-all duration-700 ease-in-out"
+            >
+                <h3 class="font-dancing text-xl sm:text-2xl font-bold">
+                    Chicken
+                </h3>
+
+                <p class="text-xs sm:text-sm">
+                    The tasty place
+                </p>
+            </div>
+
+            <img
+                src="images/chicken.png"
+                alt="Crispy Chicken"
+                class="food-image
+                    w-28 h-28
+                    sm:w-32 sm:h-32
+                    lg:w-40 lg:h-40
+                    object-contain
+                    transition-[width,height]
+                    duration-[1500ms]
+                    ease-in-out"
+                >
+
+            <h2
+                class="food-title
+                       mt-5
+                       text-xl sm:text-2xl lg:text-3xl
+                       font-bold text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                CRISPY CHICKEN
+            </h2>
+
+            <p
+                class="food-description
+                       text-xs sm:text-sm
+                       text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                24 Pieces
+            </p>
+
+        </div>
+
+
+        <!-- BIRYANI -->
+        <div
+            class="category-card group flex flex-col items-center justify-center
+                   min-h-[230px] sm:min-h-[260px] lg:h-[420px]
+                   border border-gray-200
+                   bg-[#faf9f5]
+                   cursor-pointer
+                   transition-all duration-700 ease-in-out"
+        >
+
+            <div
+                class="food-info
+                       max-h-0 opacity-0 overflow-hidden
+                       text-center text-white
+                       transition-all duration-700 ease-in-out"
+            >
+                <h3 class="font-dancing text-xl sm:text-2xl font-bold">
+                    Biryani
+                </h3>
+
+                <p class="text-xs sm:text-sm">
+                    The tasty place
+                </p>
+            </div>
+
+            <img
+                src="images/Biryani.png"
+                alt="Biryani"
+                class="food-image
+                    w-28 h-28
+                    sm:w-32 sm:h-32
+                    lg:w-40 lg:h-40
+                    object-contain
+                    transition-[width,height]
+                    duration-[1500ms]
+                    ease-in-out"
+                >
+
+            <h2
+                class="food-title
+                       mt-5
+                       text-xl sm:text-2xl lg:text-3xl
+                       font-bold text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                BIRYANI
+            </h2>
+
+            <p
+                class="food-description
+                       text-xs sm:text-sm
+                       text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                Delicious
+            </p>
+
+        </div>
+
+
+        <!-- FAST FOOD -->
+        <div
+            class="category-card group flex flex-col items-center justify-center
+                   min-h-[230px] sm:min-h-[260px] lg:h-[420px]
+                   border border-gray-200
+                   bg-[#faf9f5]
+                   cursor-pointer
+                   transition-all duration-700 ease-in-out"
+        >
+
+            <div
+                class="food-info
+                       max-h-0 opacity-0 overflow-hidden
+                       text-center text-white
+                       transition-all duration-700 ease-in-out"
+            >
+                <h3 class="font-dancing text-xl sm:text-2xl font-bold">
+                    Shawarma
+                </h3>
+
+                <p class="text-xs sm:text-sm">
+                    The tasty place
+                </p>
+            </div>
+
+            <img
+                src="images/Sharwarma.png"
+                alt="Fast Food"
+                class="food-image
+                    w-28 h-28
+                    sm:w-32 sm:h-32
+                    lg:w-40 lg:h-40
+                    object-contain
+                    transition-[width,height]
+                    duration-[1500ms]
+                    ease-in-out"
+                >
+
+            <h2
+                class="food-title
+                       mt-5
+                       text-xl sm:text-2xl lg:text-3xl
+                       font-bold text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                SHAWARMA
+            </h2>
+
+            <p
+                class="food-description
+                       text-xs sm:text-sm
+                       text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                Quick & Delicious
+            </p>
+
+        </div>
+
+
+        <!-- PIZZA -->
+        <div
+            class="category-card group flex flex-col items-center justify-center
+                   min-h-[230px] sm:min-h-[260px] lg:h-[420px]
+                   border border-gray-200
+                   bg-[#faf9f5]
+                   cursor-pointer
+                   transition-all duration-700 ease-in-out"
+        >
+
+            <div
+                class="food-info
+                       max-h-0 opacity-0 overflow-hidden
+                       text-center text-white
+                       transition-all duration-700 ease-in-out"
+            >
+                <h3 class="font-dancing text-xl sm:text-2xl font-bold">
+                    Pizza
+                </h3>
+
+                <p class="text-xs sm:text-sm">
+                    The tasty place
+                </p>
+            </div>
+
+            <img
+                src="images/pizza.png"
+                alt="Pizza"
+                class="food-image
+                    w-28 h-28
+                    sm:w-32 sm:h-32
+                    lg:w-40 lg:h-40
+                    object-contain
+                    transition-[width,height]
+                    duration-[1500ms]
+                    ase-in-out">    
+
+            <h2
+                class="food-title
+                       mt-5
+                       text-xl sm:text-2xl lg:text-3xl
+                       font-bold text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                PIZZA
+            </h2>
+
+            <p
+                class="food-description
+                       text-xs sm:text-sm
+                       text-gray-400
+                       transition-all duration-700 ease-in-out"
+            >
+                House Special
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--       BEHIND THE FOOD         -->
+<section
+    id="behind-the-food"
+    class="relative h-screen min-h-[650px] overflow-hidden bg-gray-900 text-white">
+
+    <div class="absolute inset-0">
+    
+        <div class="absolute inset-0 bg-black/55"></div>
+        <div  class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent"></div>
+    </div>
+
+    <div class="absolute inset-0">
+
+        <img
+            id="foodImage"
+            src="images/img (1).png"
+            alt="Chef cooking in the kitchen"
+            class="w-full h-full object-cover opacity-100 translate-x-0 transition-all duration-700 ease-in-out"
+            
+        >
+
+
+        <div class="absolute inset-0 bg-black/55"></div>
+        <div
+            class="absolute inset-0 bg-gradient-to-r
+                   from-black/85
+                   via-black/45
+                   to-transparent"
+        ></div>
+
+    </div> 
+
+
+    <div class="relative z-10 h-full max-w-7xl mx-auto
+            px-6 sm:px-10 lg:px-16
+            flex items-center">
+
+        <div
+            id="foodContent"
+            class="max-w-xl transition-all duration-700 ease-in-out"
+        >
+            <p
+                class="uppercase tracking-[0.35em]
+                       text-sm text-[#D8B15A] mb-5"
+            >
+                Behind the Food
+            </p>
+
+            <h2
+                id="foodTitle"
+                class="font-dancing
+                       text-5xl sm:text-6xl lg:text-7xl
+                       leading-tight mb-6"
+            >
+                It Starts Here
+            </h2>
+
+            <p
+                id="foodDescription"
+                class="text-base sm:text-lg
+                       leading-8 text-gray-200
+                       max-w-lg"
+            >
+                Every great dish begins with passion, skill,
+                and carefully selected ingredients. Our kitchen
+                is where the journey begins.
+            </p>
+
+            <div class="mt-8 flex items-center gap-4">
+
+                <span
+                    class="h-px w-12 bg-[#D8B15A]"
+                ></span>
+
+                <span
+                    id="foodStepText"
+                    class="text-sm tracking-widest text-gray-300"
+                >
+                    01 / 03
+                </span>
+
+            </div>
+
+        </div>
+
+        <button id="nextFood" type="button" aria-label="Next story"
+            class="absolute   right-6  top-1/2  -translate-y-1/2 z-50  w-14 
+                h-14  rounded-full  border  border-white/70   flex   items-center justify-center
+                text-2xl text-white hover:bg-white hover:text-black transition-all
+                duration-300
+                group"
+        >
+            <span
+               class="group-hover:translate-x-1
+               transition-transform
+               duration-300"
+            >
+             →
+            </span>
+        </button>
+
+        <div
+            class="absolute
+                   bottom-12
+                   left-6 sm:left-10 lg:left-16
+                   flex gap-3"
+        >
+
+            <span
+                class="progress-dot
+                       w-10 h-[2px]
+                       bg-white
+                       transition-all duration-500"
+            ></span>
+
+            <span
+                class="progress-dot
+                       w-10 h-[2px]
+                       bg-white/30
+                       transition-all duration-500"
+            ></span>
+
+            <span
+                class="progress-dot
+                       w-10 h-[2px]
+                       bg-white/30
+                       transition-all duration-500"
+            ></span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--                    MENU OPENING                           -->
+<section
+    id="menu"
+    class="relative min-h-screen overflow-hidden bg-[#faf9f5] text-[#0B1F3A]"
+>
+
+    <div
+        class="pointer-events-none absolute -right-10 top-1/2 z-0 -translate-y-1/2 select-none"
+    >
+        <span
+            class="text-[18rem] font-black uppercase leading-none tracking-[-0.08em] text-[#0B1F3A]/[0.035] sm:text-[22rem] lg:text-[30rem]"
+        >
+            MENU
+        </span>
+    </div>
+
+    <div
+        class="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-6 py-24 sm:px-10 lg:px-16"
+    >
+
+        <div class="grid w-full items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-24 xl:gap-32">
+
+            <div class="menu-opening-content relative z-20 max-w-2xl">
+                <div
+                    class="menu-item mb-7 flex items-center gap-4 opacity-0 translate-y-8"
+                >
+
+                    <span
+                        class="h-[2px] w-12 bg-[#D8B15A]"
+                    ></span>
+
+                    <span
+                        class="text-xs font-bold uppercase tracking-[0.3em] text-[#0B1F3A]"
+                    >
+                        Our Menu
+                    </span>
+
+                </div>
+
+
+                <h1
+                    class="menu-item opacity-0 translate-y-8 text-6xl font-black uppercase leading-[0.88] tracking-[-0.06em] sm:text-7xl md:text-8xl lg:text-[6.5rem] xl:text-[7.5rem]"
+                >
+
+                    Good Food.
+
+                    <br>
+
+               <span
+                        class="relative inline-block text-[#0B1F3A]"
+                    >
+
+                        No
+
+                        <span class="relative lg:text-[6.5rem] xl:text-[7.5rem]">
+
+                            Compromise
+
+                            <span
+                                class="absolute -bottom-2 left-0 h-2 w-full bg-[#D8B15A] sm:-bottom-3 sm:h-3"
+                            ></span>
+
+                        </span>
+
+                    </span>
+
+                </h1>
+
+
+                <p
+                    class="menu-item mt-10 max-w-md opacity-0 translate-y-8 text-sm leading-7 text-[#0B1F3A]/65 sm:text-base"
+                >
+                    From comforting classics to bold signature dishes,
+                    every plate is prepared with fresh ingredients,
+                    big flavor, and a little Foodies character.
+                </p>
+
+
+
+                <div
+                    class="menu-item mt-10 flex flex-wrap items-center gap-7 opacity-0 translate-y-8"
+                >
+
+                    <button
+                        id="exploreMenuBtn"
+                        class="group relative overflow-hidden bg-[#0B1F3A] px-7 py-4 text-xs font-bold uppercase tracking-[0.2em] text-white transition-all duration-500 hover:text-[#0B1F3A]"
+                    >
+
+                        <span
+                            class="absolute inset-0 -translate-x-full bg-[#D8B15A] transition-transform duration-500 group-hover:translate-x-0"
+                        ></span>
+
+                        <span class="relative z-10">
+                            Explore Menu
+                        </span>
+
+                    </button>
+
+
+                    <div
+                        class="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#0B1F3A]/50"
+                    >
+
+                        <span class="text-[#D8B15A]">
+                            ↓
+                        </span>
+
+                        Scroll to discover
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="relative z-10 mx-auto w-full max-w-xl">
+                <div
+                    class="absolute -right-4 -top-4 z-0 h-24 w-24 bg-[#D8B15A] sm:-right-7 sm:-top-7 sm:h-32 sm:w-32"
+                ></div>
+
+                <div
+                    id="menuImageFrame"
+                    class="menu-image relative z-10 aspect-[4/5] overflow-hidden opacity-0 scale-95"
+                >
+
+                    <img
+                        id="menuHeroImage"
+                        src="images/download (28).jfif"
+                        alt="Foodies signature dish"
+                        class="h-full w-full object-cover transition-transform duration-[1600ms] ease-out hover:scale-105"
+                    >
+
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/35 via-transparent to-transparent"
+                    ></div>
+
+
+                   <div
+                        class="absolute bottom-0 left-0 right-0 flex items-end justify-between p-6 sm:p-8"
+                    >
+
+                        <div>
+
+                            <p
+                                class="text-[10px] font-bold uppercase tracking-[0.3em] text-white/70"
+                            >
+                                Foodies
+                            </p>
+
+                            <p
+                                class="mt-1 text-xl font-bold text-white sm:text-2xl"
+                            >
+                                Made with flavor.
+                            </p>
+
+                        </div>
+
+
+                        <div
+                            class="flex h-12 w-12 items-center justify-center rounded-full bg-[#D8B15A] text-[#0B1F3A]"
+                        >
+                            <span class="text-lg">
+                                ↗
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="absolute -bottom-10 -left-5 z-20 sm:-bottom-14 sm:-left-8"
+                >
+
+                    <span
+                        class="text-7xl font-black leading-none tracking-[-0.08em] text-[#0B1F3A]/10 sm:text-9xl"
+                    >
+                        01
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div
+        class="absolute bottom-0 left-0 h-1 w-full bg-[#D8B15A]"
+    ></div>
+    </section>
+
+    <!--              02 — MENU CATEGORY NAV                      -->
+<section
+    class="relative overflow-hidden bg-[#0B1F3A] px-6 py-20 text-white sm:px-10 lg:px-16"
+>
+
+    <div
+        class="pointer-events-none absolute -right-10 top-1/2 -translate-y-1/2 select-none"
+    >
+        <span
+            class="text-[13rem] font-black uppercase leading-none tracking-[-0.08em] text-white/[0.025] sm:text-[18rem]"
+        >
+            FOOD
+        </span>
+    </div>
+
+
+    <div class="relative z-10 mx-auto max-w-7xl">
+
+        <div
+            class="mb-12 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between"
+        >
+
+            <div class="max-w-2xl">
+
+                <div class="mb-5 flex items-center gap-3">
+
+                    <span class="h-[2px] w-10 bg-[#D8B15A]"></span>
+
+                    <span
+                        class="text-xs font-bold uppercase tracking-[0.3em] text-[#D8B15A]"
+                    >
+                        Explore
+                    </span>
+
+                </div>
+
+
+                <h2
+                    class="text-5xl font-black uppercase leading-[0.9] tracking-[-0.05em] sm:text-6xl lg:text-7xl"
+                >
+                    Pick Your
+                    <span class="text-[#D8B15A]">
+                        Craving.
+                    </span>
+                </h2>
+
+            </div>
+
+
+            <p class="max-w-sm text-sm leading-7 text-white/55">
+                From small bites to big plates,
+                find exactly what you're in the mood for.
+            </p>
+
+        </div>
+
+
+        <!--CATEGORY BUTTONS-->
+
+        <div
+            id="menuCategoryList"
+            class="flex gap-3 overflow-x-auto pb-5 scrollbar-hide"
+        >
+
+            <button
+                data-category="all"
+                class="menu-category active shrink-0 bg-[#D8B15A] px-6 py-4 text-xs font-black tracking-[0.2em] text-[#0B1F3A] transition-all duration-300"
+            >
+                ALL
+                <span class="ml-3 text-[10px] opacity-60">
+                    01
+                </span>
+            </button>
+
+
+            <button
+                data-category="starters"
+                class="menu-category shrink-0 border border-white/15 px-6 py-4 text-xs font-black tracking-[0.2em] text-white/70 transition-all duration-300 hover:border-[#D8B15A]/70 hover:text-[#D8B15A] hover:-translate-y-1 hover:bg-white/[0.03]"
+            >
+                STARTERS
+                <span class="ml-3 text-[10px] opacity-40">
+                    02
+                </span>
+            </button>
+            
+
+            <button
+                data-category="burgers"
+                class="menu-category shrink-0 border border-white/15 px-6 py-4 text-xs font-black tracking-[0.2em] text-white/70 transition-all duration-300 hover:border-[#D8B15A]/70 hover:text-[#D8B15A] hover:-translate-y-1 hover:bg-white/[0.03]"
+            >
+                BURGERS
+                <span class="ml-3 text-[10px] opacity-40">
+                    04
+                </span>
+            </button>
+
+
+            <button
+                data-category="pizza"
+                class="menu-category shrink-0 border border-white/15 px-6 py-4 text-xs font-black tracking-[0.2em] text-white/70 transition-all duration-300 hover:border-[#D8B15A]/70 hover:text-[#D8B15A] hover:-translate-y-1 hover:bg-white/[0.03]"
+            >
+                PIZZA
+                <span class="ml-3 text-[10px] opacity-40">
+                    05
+                </span>
+            </button>
+
+
+            <button
+                data-category="rice"
+                class="menu-category shrink-0 border border-white/15 px-6 py-4 text-xs font-black tracking-[0.2em] text-white/70 transition-all duration-300 hover:border-[#D8B15A]/70 hover:text-[#D8B15A] hover:-translate-y-1 hover:bg-white/[0.03]"
+            >
+                RICE & BOWLS
+                <span class="ml-3 text-[10px] opacity-40">
+                    06
+                </span>
+            </button>
+
+
+            <button
+                data-category="desserts"
+                class="menu-category shrink-0 border border-white/15 px-6 py-4 text-xs font-black tracking-[0.2em] text-white/70 transition-all duration-300 hover:border-[#D8B15A]/70 hover:text-[#D8B15A] hover:-translate-y-1 hover:bg-white/[0.03]"
+            >
+                DESSERTS
+                <span class="ml-3 text-[10px] opacity-40">
+                    07
+                </span>
+            </button>
+
+
+            <button
+                data-category="drinks"
+                class="menu-category shrink-0 border border-white/15 px-6 py-4 text-xs font-black tracking-[0.2em] text-white/70 transition-all duration-300 hover:border-[#D8B15A]/70 hover:text-[#D8B15A] hover:-translate-y-1 hover:bg-white/[0.03]"
+            >
+                DRINKS
+                <span class="ml-3 text-[10px] opacity-40">
+                    08
+                </span>
+            </button>
+
+        </div>
+
+
+        <div class="mt-4 h-px w-full bg-white/10"></div>
+
+
+        <div class="mt-5 flex items-center justify-between">
+
+            <span
+                class="text-[10px] uppercase tracking-[0.25em] text-white/30"
+            >
+                Choose a category
+            </span>
+
+            <span
+                class="text-[10px] uppercase tracking-[0.25em] text-[#D8B15A]/60"
+            >
+                Swipe →
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--              03 — MENU DISPLAY                            -->
+<section
+    id="menuItems"
+    class="bg-[#faf9f5] px-6 py-20 text-[#0B1F3A] sm:px-10 lg:px-16"
+>
+
+    <div class="mx-auto max-w-7xl">
+
+        <div
+            class="mb-14 flex flex-col gap-5 border-b border-[#0B1F3A]/15 pb-8 sm:flex-row sm:items-end sm:justify-between"
+        >
+
+            <div>
+
+                <p
+                    class="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-[#D8B15A]"
+                >
+                    The Foodies Selection
+                </p>
+
+                <h2
+                    id="menuItemsTitle"
+                    class="text-5xl font-black uppercase leading-[0.9] tracking-[-0.05em] sm:text-6xl lg:text-7xl"
+                >
+                    Choose a Category
+                </h2>
+
+            </div>
+
+
+            <p
+                id="menuItemsDescription"
+                class="max-w-sm text-sm leading-6 text-[#0B1F3A]/55"
+            >
+                Click a category above to explore the menu.
+            </p>
+
+        </div>
+
+        <div
+            id="foodMenuGrid"
+            class="hidden grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3"
+        >
+            <!-- STARTERS -->
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="starters">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/rispy Bites (1).jfif"
+                        alt="Crispy Chicken Bites"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Crispy Bites
+                        </h3>
+
+                    
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Golden chicken bites with herbs and our signature sauce.
+                    </p>
+                    
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                        <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                           $8
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                           bg-[#0B1F3A] text-[#D8B15A] mb-3
+                            flex items-center justify-center 
+                            hover:scale-110 transition duration-300
+                            focus:outline-none focus:ring-0"
+                            aria-label="Add to order"
+                        >
+                          +
+                        </button>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="starters">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Loaded Fries (1).jfif"
+                        alt="Loaded Fries"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Loaded Fries
+                        </h3>
+
+                        
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Crispy fries topped with cheese, herbs and house sauce.
+                    </p>
+
+                </div>
+                <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $10
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                       hover:scale-110 transition duration-300
+                       focus:outline-none focus:ring-0 "
+                       aria-label="Add to order">
+                        +
+                    </button>
+
+                
+
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="starters">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Mozzarella Sticks (1).jfif"
+                        alt="Mozzarella Sticks"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Mozzarella Sticks
+                        </h3>
+
+                        
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Crispy golden mozzarella served with tomato dip.
+                    </p>
+
+                </div>
+                <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $42
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                    </div>
+            </article>
+
+
+
+            <!-- BURGERS -->
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="burgers">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Classic burger.jfif"
+                        alt="Classic Foodies Burger"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Classic Foodies
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Juicy beef, melted cheese and signature house sauce.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $12
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                </div>                    </div>
+
+            </article>
+<article class="food-card rounded-2xl overflow-hidden" data-category="burgers">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Smoky Signature.jfif"
+                        alt="Smoky Signature Burger"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Smoky Signature
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Smoked cheese, caramelized onions and smoky sauce.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $20
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                </div>                    </div>
+
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="burgers">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/BBQ Burger.jfif"
+                        alt="Crispy Chicken Burger"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Crispy Chicken
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Crispy chicken, lettuce, cheese and creamy sauce.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $31
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                </div>                    </div>
+
+            </article>
+
+
+
+            <!-- PIZZA -->
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="pizza">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Margherita(1).jfif"
+                        alt="Margherita Pizza"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Margherita
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Fresh tomato, mozzarella, basil and olive oil.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $23
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                </div>                    </div>
+
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="pizza">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Pepperoni (3).jfif"
+                        alt="Pepperoni Pizza"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Pepperoni
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Mozzarella, tomato sauce and generous pepperoni.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $29
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                </div>                    </div>
+
+            </article>
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="pizza">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Chicken BBQ pizza (2).jfif"
+                        alt="Chicken BBQ Pizza"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Chicken BBQ
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Grilled chicken, mozzarella, onions and BBQ sauce.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $37
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                     </div>                    </div>
+
+            </article>
+
+
+
+            <!-- RICE & BOWLS -->
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="rice">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Signature Bowl (1).jfif"
+                        alt="Signature Rice Bowl"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Signature Bowl
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Fragrant rice, grilled chicken, herbs and house spices.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $61
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                     </div>         
+               </div>
+
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="rice">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Chicken Biryan (2).jfif"
+                        alt="Chicken Biryani"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Chicken Biryani
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Fragrant basmati rice, tender chicken and aromatic spices.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $40
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                    </div>
+                </div>
+
+            </article>
+
+            
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="rice">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Teriyaki Bowl (1).jfif"
+                        alt="Teriyaki Rice Bowl"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Teriyaki Bowl
+                        </h3>
+
+                        
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Rice, grilled chicken, vegetables and sweet teriyaki glaze.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $20
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                     </div>               
+                </div>
+
+            </article>
+
+            <!-- DESSERTS -->
+            <article class="food-card rounded-2xl overflow-hidden" data-category="desserts">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Dream chocolate.jfif"
+                        alt="Chocolate Dream"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Chocolate Dream
+                        </h3>
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Rich chocolate cake with silky cream and chocolate finish.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $21
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                       hover:scale-110 transition duration-300
+                       focus:outline-none focus:ring-0"
+                       aria-label="Add to order" >
+                        +
+                    </button>
+
+                
+
+                </div>
+
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="desserts">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg">
+                    <img
+                        src="images/Cheese cake (1).jfif"
+                        alt="Classic Cheesecake"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Cheesecake
+                        </h3>
+
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Creamy cheesecake with a fresh berry topping.
+                    </p>
+
+                    <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $50
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                       hover:scale-110 transition duration-300
+                       focus:outline-none focus:ring-0"
+                       aria-label="Add to order" >
+                        +
+                    </button>
+
+                
+                    
+
+                </div>
+
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="desserts">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Warm Brownie (2).jpg"
+                        alt="Warm Chocolate Brownie"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Warm Brownie
+                        </h3>
+
+                        
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Warm chocolate brownie served with creamy vanilla.
+                    </p>
+
+                </div>
+                <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $80
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                    </div>
+            </article>
+
+            
+            <!-- DRINKS -->
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="drinks">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Berry Cooler (3).jfif"
+                        alt="Berry Cooler"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Berry Cooler
+                        </h3>
+
+                        
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Fresh berries, citrus, mint and sparkling water.
+                    </p>
+
+                </div>
+                <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $30
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                    </div>
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="drinks">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Iced Coffee (1).jfif"
+                        alt="Iced Coffee"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Iced Coffee
+                        </h3>
+
+                        
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        Cold-brew coffee, milk and a touch of vanilla.
+                    </p>
+
+                </div>
+                <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                          $36
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                    </div>
+            </article>
+
+
+            <article class="food-card rounded-2xl overflow-hidden" data-category="drinks">
+
+                <div class="relative aspect-[4/3] overflow-hidden bg-[#0B1F3A]">
+                    <img
+                        src="images/Champagne (1).jfif"
+                        alt="Fresh Lemonade"
+                        class="h-full w-full  object-cover transition-transform duration-700 hover:scale-105"
+                    >
+                </div>
+
+                <div class="pt-5 px-5">
+
+                    <div class="flex items-start justify-between gap-4">
+
+                        <h3 class="text-xl font-black uppercase ">
+                            Brut Champagne
+                        </h3>
+
+                        
+                    </div>
+
+                    <p class="mt-2 text-sm leading-6 text-[#0B1F3A]/55">
+                        A flawless golden pour, crafted for those who never settle for ordinary.
+                    </p>
+
+                </div>
+                <div class="flex items-center justify-between mt-5 px-9">
+
+                       <span class="text-lg font-semibold pb-3 text-[#0B1F3A]">
+                         $250
+                        </span>
+
+                        <button
+                            class="ml-4 w-9 h-9 shrink-0 rounded-full
+                          bg-[#0B1F3A] text-[#D8B15A] mb-3
+                           flex items-center justify-center 
+                           hover:scale-110 transition duration-300
+                           focus:outline-none focus:ring-0 "
+                           aria-label="Add to order" >
+                               +
+                        </button>
+                    </div>
+        </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--                 FEATURED DISH / CHEF'S PICK               -->
+
+<section
+    class="relative overflow-hidden bg-[#0B1F3A] px-6 py-24 text-white sm:px-10 lg:px-16"
+>
+
+    <div
+        class="pointer-events-none absolute -left-8 top-1/2 -translate-y-1/2 select-none"
+    >
+
+        <span
+            class="text-[18rem] font-black leading-none tracking-[-0.1em] text-white/[0.025] sm:text-[24rem] lg:text-[30rem]"
+        >
+            04
+        </span>
+
+    </div>
+
+
+    <div
+        class="pointer-events-none absolute right-0 top-0 h-full w-px bg-[#D8B15A]/20"
+    ></div>
+
+
+    <div
+        class="relative z-10 mx-auto max-w-7xl"
+    >
+
+    
+
+        <div
+            class="mb-12 flex items-center gap-4"
+        >
+
+            <span
+                class="h-[2px] w-12 bg-[#D8B15A]"
+            ></span>
+
+            <span
+                class="text-xs font-bold uppercase tracking-[0.3em] text-[#D8B15A]"
+            >
+                Chef's Pick
+            </span>
+
+        </div>
+        
+
+        <div
+            class="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20"
+        >
+
+            <div
+                class="group relative"
+            >
+                <div
+                    class="absolute -bottom-5 -right-5 h-full w-full border-2 border-[#D8B15A]/70"
+                ></div>
+
+
+                <div
+                    class="relative z-10 aspect-[4/3] overflow-hidden"
+                >
+
+                    <img
+                        src="images/Luxury Gourmet Lo-fi ambience (1).jfif"
+                        alt="Foodies signature featured dish"
+                        class="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
+                    >
+
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/60 via-transparent to-transparent"
+                    ></div>
+
+                    <div
+                        class="absolute bottom-5 left-6"
+                    >
+
+                        <span
+                            class="text-[10px] font-bold uppercase tracking-[0.3em] text-white/60"
+                        >
+                            Foodies Signature
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="relative z-20"
+            >
+                <p
+                    class="mb-5 text-sm font-bold tracking-[0.25em] text-[#D8B15A]"
+                >
+                    01 / SIGNATURE
+                </p>
+                <h2
+                    class="text-5xl font-black uppercase leading-[0.88] tracking-[-0.06em] sm:text-6xl lg:text-7xl"
+                >
+                    The
+                    <br>
+                    <span class="text-[#D8B15A]">
+                        Foodies
+                    </span>
+                    <br>
+                    Special.
+                </h2>
+                <p
+                    class="mt-8 max-w-md text-sm leading-7 text-white/55 sm:text-base"
+                >
+                    Our signature plate brings together bold
+                    flavors, fresh ingredients and the kind of
+                    comfort that makes you want another bite.
+                </p>
+
+                <div
+                    class="mt-8 flex flex-wrap gap-2"
+                >
+
+                    <span
+                        class="border border-white/15 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/60"
+                    >
+                        Fresh
+                    </span>
+
+                    <span
+                        class="border border-white/15 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/60"
+                    >
+                        Signature Sauce
+                    </span>
+
+                    <span
+                        class="border border-white/15 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/60"
+                    >
+                        House Special
+                    </span>
+
+                </div>
+
+                <div
+                    class="mt-10 flex flex-wrap items-center gap-7"
+                >
+
+                    <span
+                        class="text-3xl font-black text-[#D8B15A]"
+                    >
+                        $18
+                    </span>
+
+
+                    <button
+                        id="viewFeaturedDish"
+                        class="group relative overflow-hidden border border-[#D8B15A] px-7 py-4 text-xs font-bold uppercase tracking-[0.2em] text-[#D8B15A] transition-all duration-500 hover:text-[#0B1F3A]"
+                    >
+
+                        <span
+                            class="absolute inset-0 -translate-x-full bg-[#D8B15A] transition-transform duration-500 group-hover:translate-x-0"
+                        ></span>
+
+                        <span class="relative z-10">
+                            View Dish
+                        </span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>        
+
+        <div
+            class="mt-20 flex flex-col gap-5 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between"
+        >
+
+            <p
+                class="text-xs uppercase tracking-[0.25em] text-white/35"
+            >
+                Made for the table.
+            </p>
+
+            <p
+                class="max-w-md text-right text-sm italic text-white/40"
+            >
+                "The dish people come back for."
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CUSTOMER REVIEWS SECTION -->
+<section id="testimonials" class="bg-img mb-7">
+    <div class="mx-auto max-w-7xl">
+        <div class="mb-12 text-center">
+            <p class="mb-3 text-sm font-semibold uppercase tracking-[4px] text-[#D8B15A]">
+                The Foodies Family
+            </p>
+
+            <h2 class="text-4xl font-extrabold text-white md:text-5xl">
+                What Our <span class="text-[#D8B15A]">Customers Say</span>
+            </h2>
+
+            <p class="mx-auto mt-4 max-w-xl leading-7 text-gray-400">
+                Real experiences, honest reviews, and the dishes
+                that keep our customers coming back.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 items-start gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+            <article class="rounded-3xl border border-white/10 bg-[#0B1F3A] p-6 transition duration-300 hover:border-[#D8B15A]/40">
+
+                <div class="flex items-center gap-4">
+                    <img
+                        src="images/Ashwarya Rai.jfif"
+                        alt="Ashwarya Rai"
+                        class="h-14 w-14 rounded-full border-2 border-[#D8B15A] object-cover"
+                    />
+
+                    <div>
+                        <h3 class="font-bold text-white">Sarah Johnson</h3>
+                        <p class="mt-1 text-sm text-gray-400">Foodies customer</p>
+                    </div>
+
+                    <span class="ml-auto text-2xl text-[#D8B15A]">❝</span>
+                </div>
+                <div class="mt-6 text-xl tracking-widest text-[#D8B15A]">
+                    ★★★★★
+                </div>
+                <p class="mt-4 min-h-32 leading-7 text-gray-300">
+                    "I absolutely love the food here! The burger was juicy,
+                    fresh, and full of flavor. Everything was prepared
+                    perfectly, and the service made the experience even
+                    better. Definitely one of my favorite places to eat."
+                </p>
+                <button
+                    type="button"
+                    class="favorite-dish mt-5 flex w-full items-center justify-between gap-3 rounded-xl border border-[#D8B15A]/20 bg-[#D8B15A]/5 px-4 py-3 text-left transition hover:border-[#D8B15A]/60 hover:bg-[#D8B15A]/10"
+                    aria-expanded="false"
+                >
+                    <span>
+                        <span class="block text-xs uppercase tracking-wider text-gray-400">
+                            Favorite dish
+                        </span>
+                        <span class="mt-1 block font-semibold text-[#D8B15A]">
+                            Classic Gourmet Burger
+                        </span>
+                    </span>
+
+                    <span class="dish-arrow text-xl text-[#D8B15A] transition-transform duration-300">
+                        ↓
+                    </span>
+                </button>
+                <div class="dish-image mt-0 max-h-0 overflow-hidden opacity-0 transition-all duration-500 ease-in-out">
+                    <img
+                        src="images/Classic burger.jfif"
+                        alt="Classic gourmet burger"
+                        loading="lazy"
+                        class="h-48 w-full rounded-xl object-cover"
+                    />
+                </div>
+
+            </article>
+
+            <article class="rounded-3xl border border-white/10 bg-[#0B1F3A] p-6 transition duration-300 hover:border-[#D8B15A]/40">
+
+                <div class="flex items-center gap-4">
+                    <img
+                        src="images/Kendall Jenner.jfif"
+                        alt="Kendal Jenner"
+                        class="h-14 w-14 rounded-full border-2 border-[#D8B15A] object-cover"
+                    />
+
+                    <div>
+                        <h3 class="font-bold text-white">Kendal Jenner</h3>
+                        <p class="mt-1 text-sm text-gray-400">Foodies customer</p>
+                    </div>
+
+                    <span class="ml-auto text-2xl text-[#D8B15A]">❝</span>
+                </div>
+
+                
+                <div class="mt-6 text-xl tracking-widest text-[#D8B15A]">
+                    ★★★★★
+                </div>
+
+                
+                <p class="mt-4 min-h-32 leading-7 text-gray-300">
+                    "The pizza was incredible from the very first bite.
+                    The crust was perfectly baked, the cheese was delicious,
+                    and the toppings tasted fresh. It's the kind of place
+                    you want to visit again with your friends."
+                </p>
+
+                <button
+                    type="button"
+                    class="favorite-dish mt-5 flex w-full items-center justify-between gap-3 rounded-xl border border-[#D8B15A]/20 bg-[#D8B15A]/5 px-4 py-3 text-left transition hover:border-[#D8B15A]/60 hover:bg-[#D8B15A]/10"
+                    aria-expanded="false"
+                >
+                    <span>
+                        <span class="block text-xs uppercase tracking-wider text-gray-400">
+                            Favorite dish
+                        </span>
+                        <span class="mt-1 block font-semibold text-[#D8B15A]">
+                            Italian Cheese Pizza
+                        </span>
+                    </span>
+
+                    <span class="dish-arrow text-xl text-[#D8B15A] transition-transform duration-300">
+                        ↓
+                    </span>
+                </button>
+
+                
+                <div class="dish-image mt-0 max-h-0 overflow-hidden opacity-0 transition-all duration-500 ease-in-out">
+                    <img
+                        src="images/Margherita(1).jfif"
+                        alt="Italian cheese pizza"
+                        loading="lazy"
+                        class="h-48 w-full rounded-xl object-cover"
+                    />
+                </div>
+
+            </article>
+
+            </article>
+
+         <article class="rounded-3xl border border-white/10 bg-[#0B1F3A] p-6 transition duration-300 hover:border-[#D8B15A]/40">
+
+                <div class="flex items-center gap-4">
+                    <img
+                        src="images/Michele Morrone.jfif"
+                        alt="Michele Morrone"
+                        class="h-14 w-14 rounded-full border-2 border-[#D8B15A] object-cover"
+                    />
+
+                    <div>
+                        <h3 class="font-bold text-white">Michele Morrone</h3>
+                        <p class="mt-1 text-sm text-gray-400">Foodies customer</p>
+                    </div>
+
+                    <span class="ml-auto text-2xl text-[#D8B15A]">❝</span>
+                </div>
+
+                
+                <div class="mt-6 text-xl tracking-widest text-[#D8B15A]">
+                    ★★★★★
+                </div>
+
+                
+                <p class="mt-4 min-h-32 leading-7 text-gray-300">
+                    “The Brut Champagne was elegant, crisp, and beautifully refreshing. I loved its delicate bubbles, balanced flavor, and the luxurious way it was served. The atmosphere at Foodies made the whole experience feel even more special.”
+                </p>
+
+                <button
+                    type="button"
+                    class="favorite-dish mt-5 flex w-full items-center justify-between gap-3 rounded-xl border border-[#D8B15A]/20 bg-[#D8B15A]/5 px-4 py-3 text-left transition hover:border-[#D8B15A]/60 hover:bg-[#D8B15A]/10"
+                    aria-expanded="false"
+                >
+                    <span>
+                        <span class="block text-xs uppercase tracking-wider text-gray-400">
+                            Favorite Champagne
+                        </span>
+                        <span class="mt-1 block font-semibold text-[#D8B15A]">
+                            Brut Champagne
+                        </span>
+                    </span>
+
+                    <span class="dish-arrow text-xl text-[#D8B15A] transition-transform duration-300">
+                        ↓
+                    </span>
+                </button>
+
+                
+                <div class="dish-image mt-0 max-h-0 overflow-hidden opacity-0 transition-all duration-500 ease-in-out">
+                    <img
+                        src="images/Champagne (1).jfif"
+                        alt="Creamy Italian pasta"
+                        loading="lazy"
+                        class="h-48 w-full rounded-xl object-cover"
+                    />
+                </div>
+
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- Booking -->
+
+<section id="contact" class="bg-[#faf9f5] px-6 py-16">
+  <div class="mx-auto max-w-6xl">
+    <div class="mb-10 text-center">
+      <p class="mb-2 font-medium uppercase tracking-[0.3em] text-[#D8B15A]">
+        Your Table Awaits
+      </p>
+      <h2 class="text-4xl font-bold text-[#0B1F3A]">
+        Book a Table
+      </h2>
+      <p class="mx-auto mt-4 max-w-xl text-gray-600">
+        Planning a meal with family or friends?
+        Reserve your table and enjoy your favorite food with us.
+      </p>
+    </div>
+
+    <div class="mx-auto max-w-2xl rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+      <form id="bookingForm" class="space-y-5">
+        <div>
+          <label for="bookingName" class="mb-2 block font-medium text-[#0B1F3A]">
+            Full Name
+          </label>
+          <input id="bookingName" type="text" placeholder="Enter your name"
+            class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#D8B15A]"
+            required />
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label for="bookingEmail" class="mb-2 block font-medium text-[#0B1F3A]">
+              Email Address
+            </label>
+            <input id="bookingEmail" type="email" placeholder="Enter your email"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#D8B15A]"
+              required />
+          </div>
+
+          <div>
+            <label for="bookingPhone" class="mb-2 block font-medium text-[#0B1F3A]">
+              Phone Number
+            </label>
+            <input id="bookingPhone" type="tel" placeholder="Enter your phone"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#D8B15A]"
+              required />
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label for="bookingDate" class="mb-2 block font-medium text-[#0B1F3A]">
+              Date
+            </label>
+            <input id="bookingDate" type="date"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#D8B15A]"
+              required />
+          </div>
+
+          <div>
+            <label for="bookingTime" class="mb-2 block font-medium text-[#0B1F3A]">
+              Time
+            </label>
+            <input id="bookingTime" type="time"
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#D8B15A]"
+              required />
+          </div>
+        </div>
+
+        <div>
+          <label for="bookingGuests" class="mb-2 block font-medium text-[#0B1F3A]">
+            Number of Guests
+          </label>
+          <select id="bookingGuests"
+            class="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 outline-none focus:border-[#D8B15A]"
+            required>
+            <option value="">Select guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6 Guests</option>
+            <option value="7+">7 or more Guests</option>
+          </select>
+        </div>
+
+        <button type="submit"
+          class="w-full rounded-lg bg-[#0B1F3A] px-6 py-3 font-semibold text-white transition hover:bg-[#D8B15A] hover:text-[#0B1F3A]">
+          Reserve My Table
+        </button>
+
+        <p id="bookingMessage" class="text-center text-sm text-[#0B1F3A]" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+    <!-- Footer -->
+    <footer class="bg-[#0B1F3A] text-white py-10 ">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+
+                <h2 class="text-3xl font-bold">
+                    Foodies
+                </h2>
+
+                
+            <ul class="hidden md:flex gap-8 font-medium">
+               <li><a href="#home" class="hover:text-[#D8B15A] transition">Home</a></li>
+               <li><a href="#category" class="hover:text-[#D8B15A] transition">Category</a></li>
+               <li><a href="#behind-the-food" class="hover:text-[#D8B15A] transition">Behind The Food</a></li>
+               <li><a href="#menu" class="hover:text-[#D8B15A] transition">Menu</a></li>
+               <li><a href="#testimonials" class="hover:text-[#D8B15A] transition">Testimonials</a></li>
+               <li><a href="#contact" class="hover:text-[#D8B15A] transition">Contact</a></li>
+            </ul>
+            </div>
+
+            <p class="text-center mt-8 text-gray-400">
+
+                © 2026 Foodies. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
